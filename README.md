@@ -3,7 +3,7 @@
 
 <!---![Tetsuhisa00's GitHub stats](https://github-readme-stats.vercel.app/api?username=Tetsuhisa00&show_icons=true&theme=cobalt2)--->
 
-
+<!---
 </div>
 <div align="left">
   <a src="https://github.com/Tetsuhisa00/github-readme-stats">
